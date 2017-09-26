@@ -12,3 +12,5 @@ http://www.java2blog.com/2016/08/spring-mvc-hibernate-mysql-crud-example.html
 
 
 https://github.com/pradeep86bmsce/springproject
+
+http://andyshora.com/full-stack-developers.html
